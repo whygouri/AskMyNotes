@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AskMyNotes</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #222;
+    }
+
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    section {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    input[type="file"],
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    #answer {
+      padding-top: 10px;
+    }
+
+    #qtype-pill,
+    #tool-pill {
+      display: inline-block;
+      background-color: #dbeafe;
+      color: #1e40af;
+      padding: 6px 10px;
+      border-radius: 20px;
+      margin-right: 10px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    details {
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111827;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>AskMyNotes</h1>
+    <p>Upload a PDF. Ask a question. Get a grounded answer.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <label for="pdf-input">Upload your notes (PDF)</label>
+      <input type="file" id="pdf-input" accept="application/pdf">
+      <p id="upload-status"></p>
+    </section>
+
+    <section>
+      <label for="question">Your question</label>
+      <textarea id="question" rows="3" placeholder="Type your question here..."></textarea>
+      <button id="ask-btn" type="button">Submit</button>
+      <p id="status"></p>
+    </section>
+
+    <section>
+      <div id="answer" hidden>
+
+        <h2>Answer</h2>
+
+        <p id="qtype-pill" hidden></p>
+        <p id="tool-pill" hidden></p>
+
+        <p id="answer-text"></p>
+
+        <details id="sources" hidden>
+          <summary>Sources</summary>
+          <ul id="sources-list"></ul>
+        </details>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built in the AI Engineering Bootcamp.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+
+</body>
+</html>

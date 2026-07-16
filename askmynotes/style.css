@@ -1,0 +1,106 @@
+ody{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    padding-top: 30px;
+}
+
+h1{
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    text-align: center;
+    color: grey;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+.upload-section{
+    margin-bottom: 50px;
+}
+
+.upload-section h3{
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.upload-btn{
+    background-color: #d9d9d9;
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.file-text{
+    color: grey;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.question-section{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.question-section h2{
+    color: black;
+    margin-bottom: 15px;
+}
+
+input{
+    width: 60%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: white;
+}
+
+input::placeholder{
+    color: grey;
+}
+
+.button-area{
+    width: 60%;
+    margin: 15px auto;
+    text-align: right;
+}
+
+.submit-btn{
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.answer-section h2{
+    color: black;
+    margin-bottom: 15px;
+}
+
+.answer-box{
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    color: grey;
+    min-height: 100px;
+    background-color: white;
+}
